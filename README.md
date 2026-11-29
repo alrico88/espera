@@ -14,16 +14,16 @@ Using yarn:
 
 ## Usage
 
-Using CommonJS
+Using CommonJS (requires a Node.js version with `require(esm)` support, 20.19+ or 22.12+, since the package is ESM-only)
 
 ```javascript
-const { sleep } = require('espera');
+const { sleep } = require("espera");
 ```
 
 Using imports
 
 ```javascript
-import { sleep } from 'espera';
+import { sleep } from "espera";
 ```
 
 Then, in an async function:
